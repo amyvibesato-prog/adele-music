@@ -1,0 +1,205 @@
+{
+    "version":  "1.0",
+    "updatedAt":  "2026-11-28T19:22:09Z",
+    "tracks":  [
+                   {
+                       "id":  "dystopia_calm_district12_01",
+                       "title":  "Дистрикт 12 — Спокійний ранок",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "calm",
+                       "intensity":  1,
+                       "tags":  [
+                                    "антиутопія",
+                                    "побут",
+                                    "ліс",
+                                    "ранок",
+                                    "спокійна акустична гітара",
+                                    "теплий фолк",
+                                    "без напруги",
+                                    "повістування"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_calm_district12_01.mp3"
+                   },
+                   {
+                       "id":  "thriller_tension_arena_01",
+                       "title":  "Арена — Обережна тривога",
+                       "layer":  "music",
+                       "category":  "thriller",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "tags":  [
+                                    "трилер",
+                                    "арена",
+                                    "ліс",
+                                    "полювання",
+                                    "низька віолончель",
+                                    "обережна тривога",
+                                    "небезпека",
+                                    "не хорор"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/thriller_tension_arena_01.mp3"
+                   },
+                   {
+                       "id":  "thriller_action_chase_01",
+                       "title":  "Погоня — Бій за виживання",
+                       "layer":  "music",
+                       "category":  "thriller",
+                       "mood":  "action",
+                       "intensity":  5,
+                       "tags":  [
+                                    "трилер",
+                                    "погоня",
+                                    "бій",
+                                    "виживання",
+                                    "швидкі барабани",
+                                    "різкі струнні",
+                                    "адреналін",
+                                    "кульмінація"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/thriller_action_chase_01.mp3"
+                   },
+                   {
+                       "id":  "drama_tragic_farewell_01",
+                       "title":  "Прощання — Важка втрата",
+                       "layer":  "music",
+                       "category":  "drama",
+                       "mood":  "tragic",
+                       "intensity":  4,
+                       "tags":  [
+                                    "драма",
+                                    "смерть персонажа",
+                                    "втрата",
+                                    "прощання",
+                                    "сумне піаніно",
+                                    "віолончель",
+                                    "повільно",
+                                    "без екшну"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_tragic_farewell_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_mysterious_capitol_01",
+                       "title":  "Капітолій — Холодна розкіш",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "mysterious",
+                       "intensity":  2,
+                       "tags":  [
+                                    "антиутопія",
+                                    "капітолій",
+                                    "холодна розкіш",
+                                    "палац",
+                                    "стримані струнні",
+                                    "синтезатор",
+                                    "без страху",
+                                    "інтрига"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_mysterious_capitol_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_tension_reaping_01",
+                       "title":  "Жнива — Важке очікування",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "tags":  [
+                                    "антиутопія",
+                                    "жнива",
+                                    "натовп",
+                                    "приреченість",
+                                    "важке очікування",
+                                    "повільні духові",
+                                    "похмуро",
+                                    "не хорор"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_tension_reaping_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_mysterious_night_01",
+                       "title":  "Ніч на Арені — Тихе спостереження",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "mysterious",
+                       "intensity":  2,
+                       "tags":  [
+                                    "антиутопія",
+                                    "ніч",
+                                    "тіні",
+                                    "тихе спостереження",
+                                    "спокійний темний ембієнт",
+                                    "не страшна",
+                                    "повільно"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_mysterious_night_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_epic_rebellion_01",
+                       "title":  "Іскра бунту — Сміливість і надія",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "epic",
+                       "intensity":  4,
+                       "tags":  [
+                                    "антиутопія",
+                                    "бунт",
+                                    "сміливість",
+                                    "надія",
+                                    "героїзм",
+                                    "оркестр",
+                                    "валторни",
+                                    "наростаючий драматизм"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_epic_rebellion_01.mp3"
+                   },
+                   {
+                       "id":  "drama_melancholy_aftermath_01",
+                       "title":  "Після бурі — Світлий сум",
+                       "layer":  "music",
+                       "category":  "drama",
+                       "mood":  "melancholy",
+                       "intensity":  1,
+                       "tags":  [
+                                    "драма",
+                                    "втома",
+                                    "тиша після бурі",
+                                    "спогади",
+                                    "мінімалістичне піаніно",
+                                    "світлий сум",
+                                    "дуже тихо",
+                                    "повістування"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_melancholy_aftermath_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_calm_nightwind_01",
+                       "title":  "Нічний вітер — Спокійне очікування",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "calm",
+                       "intensity":  1,
+                       "tags":  [
+                                    "антиутопія",
+                                    "ніч",
+                                    "холодний вітер",
+                                    "тихе очікування",
+                                    "спокійна мелодія",
+                                    "не страшна",
+                                    "не хорор",
+                                    "повістування"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_calm_nightwind_01.mp3"
+                   }
+               ]
+}
