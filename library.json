@@ -1,6 +1,6 @@
 {
-    "version":  "1.0",
-    "updatedAt":  "2026-11-28T19:22:09Z",
+    "version":  "1.3",
+    "updatedAt":  "2026-12-12T10:10:00Z",
     "tracks":  [
                    {
                        "id":  "dystopia_calm_district12_01",
@@ -15,6 +15,7 @@
                                     "ліс",
                                     "ранок",
                                     "спокійна акустична гітара",
+                                    "м\u0027які струнні",
                                     "теплий фолк",
                                     "без напруги",
                                     "повістування"
@@ -23,20 +24,63 @@
                        "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_calm_district12_01.mp3"
                    },
                    {
+                       "id":  "dystopia_tension_reaping_01",
+                       "title":  "Жнива — Важке очікування",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "tags":  [
+                                    "антиутопія",
+                                    "жнива",
+                                    "натовп",
+                                    "приреченість",
+                                    "важке очікування",
+                                    "низька віолончель",
+                                    "повільні литаври",
+                                    "похмурий дрон",
+                                    "не хорор"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_tension_reaping_01.mp3"
+                   },
+                   {
+                       "id":  "dystopia_epic_rebellion_01",
+                       "title":  "Іскра бунту — Героїчний підйом",
+                       "layer":  "music",
+                       "category":  "dystopia",
+                       "mood":  "epic",
+                       "intensity":  4,
+                       "tags":  [
+                                    "антиутопія",
+                                    "бунт",
+                                    "сміливість",
+                                    "надія",
+                                    "перемога",
+                                    "героїзм",
+                                    "світлий кіно-оркестр",
+                                    "валторни",
+                                    "швидкі струнні"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_epic_rebellion_01.mp3"
+                   },
+                   {
                        "id":  "thriller_tension_arena_01",
-                       "title":  "Арена — Обережна тривога",
+                       "title":  "Арена — Темна напруга",
                        "layer":  "music",
                        "category":  "thriller",
                        "mood":  "tension",
                        "intensity":  3,
                        "tags":  [
                                     "трилер",
+                                    "напруга",
+                                    "змова",
+                                    "нічне місто",
                                     "арена",
-                                    "ліс",
-                                    "полювання",
-                                    "низька віолончель",
-                                    "обережна тривога",
-                                    "небезпека",
+                                    "темний трип-хоп біт",
+                                    "глибока віолончель",
+                                    "тривожне піаніно",
                                     "не хорор"
                                 ],
                        "loop":  true,
@@ -54,8 +98,8 @@
                                     "погоня",
                                     "бій",
                                     "виживання",
-                                    "швидкі барабани",
-                                    "різкі струнні",
+                                    "швидкі драйвові струнні",
+                                    "потужні барабани",
                                     "адреналін",
                                     "кульмінація"
                                 ],
@@ -63,103 +107,69 @@
                        "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/thriller_action_chase_01.mp3"
                    },
                    {
-                       "id":  "drama_tragic_farewell_01",
-                       "title":  "Прощання — Важка втрата",
+                       "id":  "drama_calm_pines_01",
+                       "title":  "Де гнуться сосни — Тихий дощ і роздуми",
                        "layer":  "music",
                        "category":  "drama",
-                       "mood":  "tragic",
-                       "intensity":  4,
+                       "mood":  "calm",
+                       "intensity":  1,
                        "tags":  [
                                     "драма",
-                                    "смерть персонажа",
-                                    "втрата",
-                                    "прощання",
-                                    "сумне піаніно",
-                                    "віолончель",
-                                    "повільно",
-                                    "без екшну"
+                                    "спокій",
+                                    "дощ",
+                                    "ліс",
+                                    "роздуми",
+                                    "тихе піаніно",
+                                    "акустична гітара",
+                                    "тепла віолончель",
+                                    "дуже тихо",
+                                    "повістування"
                                 ],
                        "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_tragic_farewell_01.mp3"
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_calm_pines_01.mp3"
                    },
                    {
-                       "id":  "dystopia_mysterious_capitol_01",
-                       "title":  "Капітолій — Холодна розкіш",
+                       "id":  "drama_calm_lofi_01",
+                       "title":  "Ранковий туман — Спокійний lo-fi",
                        "layer":  "music",
-                       "category":  "dystopia",
-                       "mood":  "mysterious",
-                       "intensity":  2,
+                       "category":  "drama",
+                       "mood":  "calm",
+                       "intensity":  1,
                        "tags":  [
-                                    "антиутопія",
-                                    "капітолій",
-                                    "холодна розкіш",
-                                    "палац",
-                                    "стримані струнні",
-                                    "синтезатор",
-                                    "без страху",
-                                    "інтрига"
+                                    "драма",
+                                    "сучасність",
+                                    "спокій",
+                                    "ранок",
+                                    "спів птахів",
+                                    "м\u0027який lo-fi біт",
+                                    "повітряні синти",
+                                    "без напруги",
+                                    "повістування"
                                 ],
                        "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_mysterious_capitol_01.mp3"
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_calm_lofi_01.mp3"
                    },
                    {
-                       "id":  "dystopia_tension_reaping_01",
-                       "title":  "Жнива — Важке очікування",
+                       "id":  "drama_cozy_rainlofi_01",
+                       "title":  "Нічний дощ — Затишний chillhop",
                        "layer":  "music",
-                       "category":  "dystopia",
-                       "mood":  "tension",
-                       "intensity":  3,
+                       "category":  "drama",
+                       "mood":  "cozy",
+                       "intensity":  1,
                        "tags":  [
-                                    "антиутопія",
-                                    "жнива",
-                                    "натовп",
-                                    "приреченість",
-                                    "важке очікування",
-                                    "повільні духові",
-                                    "похмуро",
-                                    "не хорор"
-                                ],
-                       "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_tension_reaping_01.mp3"
-                   },
-                   {
-                       "id":  "dystopia_mysterious_night_01",
-                       "title":  "Ніч на Арені — Тихе спостереження",
-                       "layer":  "music",
-                       "category":  "dystopia",
-                       "mood":  "mysterious",
-                       "intensity":  2,
-                       "tags":  [
-                                    "антиутопія",
+                                    "драма",
+                                    "затишок",
                                     "ніч",
-                                    "тіні",
-                                    "тихе спостереження",
-                                    "спокійний темний ембієнт",
+                                    "дощ за вікном",
+                                    "сучасність",
+                                    "тепле піаніно",
+                                    "м\u0027який chillhop біт",
+                                    "легкі вокальні ехо",
                                     "не страшна",
-                                    "повільно"
+                                    "повістування"
                                 ],
                        "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_mysterious_night_01.mp3"
-                   },
-                   {
-                       "id":  "dystopia_epic_rebellion_01",
-                       "title":  "Іскра бунту — Сміливість і надія",
-                       "layer":  "music",
-                       "category":  "dystopia",
-                       "mood":  "epic",
-                       "intensity":  4,
-                       "tags":  [
-                                    "антиутопія",
-                                    "бунт",
-                                    "сміливість",
-                                    "надія",
-                                    "героїзм",
-                                    "оркестр",
-                                    "валторни",
-                                    "наростаючий драматизм"
-                                ],
-                       "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_epic_rebellion_01.mp3"
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_cozy_rainlofi_01.mp3"
                    },
                    {
                        "id":  "drama_melancholy_aftermath_01",
@@ -170,10 +180,12 @@
                        "intensity":  1,
                        "tags":  [
                                     "драма",
+                                    "меланхолія",
+                                    "дощ",
                                     "втома",
-                                    "тиша після бурі",
                                     "спогади",
-                                    "мінімалістичне піаніно",
+                                    "ніжне піаніно",
+                                    "тепла віолончель",
                                     "світлий сум",
                                     "дуже тихо",
                                     "повістування"
@@ -182,24 +194,734 @@
                        "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_melancholy_aftermath_01.mp3"
                    },
                    {
-                       "id":  "dystopia_calm_nightwind_01",
-                       "title":  "Нічний вітер — Спокійне очікування",
+                       "id":  "drama_tragic_farewell_01",
+                       "title":  "Прощання — Важка втрата",
                        "layer":  "music",
-                       "category":  "dystopia",
-                       "mood":  "calm",
-                       "intensity":  1,
+                       "category":  "drama",
+                       "mood":  "tragic",
+                       "intensity":  4,
                        "tags":  [
-                                    "антиутопія",
-                                    "ніч",
-                                    "холодний вітер",
-                                    "тихе очікування",
-                                    "спокійна мелодія",
-                                    "не страшна",
-                                    "не хорор",
-                                    "повістування"
+                                    "драма",
+                                    "трагедія",
+                                    "смерть персонажа",
+                                    "втрата",
+                                    "прощання",
+                                    "проникливе піаніно",
+                                    "плачуча скрипка",
+                                    "емоційні струнні",
+                                    "повільно",
+                                    "без екшну"
                                 ],
                        "loop":  true,
-                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dystopia_calm_nightwind_01.mp3"
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_tragic_farewell_01.mp3"
+                   },
+                   {
+                       "id":  "drama_tragic_saltwater_01",
+                       "title":  "Солона могила — Морська скорбота",
+                       "layer":  "music",
+                       "category":  "drama",
+                       "mood":  "tragic",
+                       "intensity":  4,
+                       "tags":  [
+                                    "драма",
+                                    "трагедія",
+                                    "море",
+                                    "хвилі",
+                                    "втрата",
+                                    "смерть",
+                                    "прощання",
+                                    "скорботна віолончель",
+                                    "скрипка",
+                                    "повільно",
+                                    "без екшну"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/drama_tragic_saltwater_01.mp3"
+                   },
+                   {
+                       "id":  "fantasy_calm_heather_01",
+                       "title":  "Сонце на вересі — Світлий спокій",
+                       "layer":  "music",
+                       "category":  "fantasy",
+                       "mood":  "calm",
+                       "intensity":  2,
+                       "tags":  [
+                                    "фентезі",
+                                    "природа",
+                                    "сонячний день",
+                                    "луки",
+                                    "дружба",
+                                    "ніжна романтика",
+                                    "кельтський фолк",
+                                    "акустична гітара",
+                                    "дерев\u0027яна флейта",
+                                    "тепла скрипка",
+                                    "без напруги"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/fantasy_calm_heather_01.mp3"
+                   },
+                   {
+                       "id":  "fantasy_cozy_tavern_01",
+                       "title":  "Залізо, сіль і кістка — Таверна та пригоди",
+                       "layer":  "music",
+                       "category":  "fantasy",
+                       "mood":  "cozy",
+                       "intensity":  4,
+                       "tags":  [
+                                    "фентезі",
+                                    "таверна",
+                                    "свято",
+                                    "пірати",
+                                    "корабель",
+                                    "весела пригода",
+                                    "жвава скрипка",
+                                    "запальні барабани",
+                                    "фолк-танець",
+                                    "вигуки без слів",
+                                    "без страху"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/fantasy_cozy_tavern_01.mp3"
+                   },
+                   {
+                       "id":  "fantasy_epic_ironboughs_01",
+                       "title":  "Під залізним гіллям — Велична подорож",
+                       "layer":  "music",
+                       "category":  "fantasy",
+                       "mood":  "epic",
+                       "intensity":  4,
+                       "tags":  [
+                                    "фентезі",
+                                    "подорож",
+                                    "давній ліс",
+                                    "героїзм",
+                                    "шляхетна драма",
+                                    "віолончель",
+                                    "епічний оркестр",
+                                    "валторни",
+                                    "наростаючий драматизм"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/fantasy_epic_ironboughs_01.mp3"
+                   },
+                   {
+                       "id":  "dark_fantasy_tension_weight_01",
+                       "title":  "Під гнітом темряви — Важке передчуття",
+                       "layer":  "music",
+                       "category":  "dark_fantasy",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "tags":  [
+                                    "темне фентезі",
+                                    "підземелля",
+                                    "печера",
+                                    "краплі води",
+                                    "гнітюча атмосфера",
+                                    "важкий бас",
+                                    "драматична скрипка",
+                                    "тривога",
+                                    "небезпека",
+                                    "без екшну"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dark_fantasy_tension_weight_01.mp3"
+                   },
+                   {
+                       "id":  "dark_fantasy_action_palepeak_01",
+                       "title":  "Під блідою вершиною — Поклик війни",
+                       "layer":  "music",
+                       "category":  "dark_fantasy",
+                       "mood":  "action",
+                       "intensity":  4,
+                       "tags":  [
+                                    "темне фентезі",
+                                    "північ",
+                                    "ритуал",
+                                    "підготовка до бою",
+                                    "бойові барабани",
+                                    "роги",
+                                    "горловий спів без слів",
+                                    "тагельхарпа",
+                                    "загроза"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/dark_fantasy_action_palepeak_01.mp3"
+                   },
+                   {
+                       "id":  "historical_mysterious_court_01",
+                       "title":  "Палацові інтриги — Вікторіанська таємниця",
+                       "layer":  "music",
+                       "category":  "historical",
+                       "mood":  "mysterious",
+                       "intensity":  2,
+                       "tags":  [
+                                    "вікторіанка",
+                                    "історична",
+                                    "палац",
+                                    "інтрига",
+                                    "детектив",
+                                    "камерні струнні",
+                                    "піцикато",
+                                    "неокласика",
+                                    "без страху"
+                                ],
+                       "loop":  true,
+                       "url":  "https://cdn.jsdelivr.net/gh/amyvibesato-prog/adele-music@main/audio/historical_mysterious_court_01.mp3"
+                   },
+                   {
+                       "id":  "historical_calm_study_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/historical_calm_study_01.mp3",
+                       "tags":  [
+                                    "salon",
+                                    "piano",
+                                    "strings",
+                                    "victorian"
+                                ],
+                       "mood":  "calm",
+                       "category":  "historical",
+                       "title":  "Afternoons in the Study",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "drama_romantic_beforespeak_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/drama_romantic_beforespeak_01.mp3",
+                       "tags":  [
+                                    "piano",
+                                    "cello",
+                                    "tender",
+                                    "intimate"
+                                ],
+                       "mood":  "romantic",
+                       "category":  "drama",
+                       "title":  "Before We Speak",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "thriller_mysterious_waterline_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/thriller_mysterious_waterline_01.mp3",
+                       "tags":  [
+                                    "pizzicato",
+                                    "violin",
+                                    "suspense",
+                                    "nautical"
+                                ],
+                       "mood":  "mysterious",
+                       "category":  "thriller",
+                       "title":  "Below The Waterline",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "horror_tension_blacktide_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/horror_tension_blacktide_01.mp3",
+                       "tags":  [
+                                    "drone",
+                                    "strings",
+                                    "dread",
+                                    "gothic"
+                                ],
+                       "mood":  "tension",
+                       "category":  "horror",
+                       "title":  "Below the Black Tide",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "dark_fantasy_tragic_blackenedtide_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_tragic_blackenedtide_01.mp3",
+                       "tags":  [
+                                    "ambient",
+                                    "cello",
+                                    "dark",
+                                    "ocean"
+                                ],
+                       "mood":  "tragic",
+                       "category":  "dark_fantasy",
+                       "title":  "Beneath the Blackened Tide",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "dark_fantasy_tension_keel_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_tension_keel_01.mp3",
+                       "tags":  [
+                                    "cello",
+                                    "drums",
+                                    "march",
+                                    "nautical"
+                                ],
+                       "mood":  "tension",
+                       "category":  "dark_fantasy",
+                       "title":  "Bones Beneath the Keel",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "fantasy_cozy_hearth_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_cozy_hearth_01.mp3",
+                       "tags":  [
+                                    "harp",
+                                    "flute",
+                                    "warm",
+                                    "tavern"
+                                ],
+                       "mood":  "cozy",
+                       "category":  "fantasy",
+                       "title":  "Late Night at the Hearth",
+                       "intensity":  1
+                   },
+                   {
+                       "id":  "historical_action_cannonfire_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/historical_action_cannonfire_01.mp3",
+                       "tags":  [
+                                    "orchestral",
+                                    "battle",
+                                    "naval",
+                                    "strings"
+                                ],
+                       "mood":  "action",
+                       "category":  "historical",
+                       "title":  "Salt and Cannonfire",
+                       "intensity":  4
+                   },
+                   {
+                       "id":  "fantasy_mysterious_ironwood_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_mysterious_ironwood_01.mp3",
+                       "tags":  [
+                                    "harp",
+                                    "flute",
+                                    "forest",
+                                    "strings"
+                                ],
+                       "mood":  "mysterious",
+                       "category":  "fantasy",
+                       "title":  "Shadows of the Ironwood",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "drama_melancholy_frost_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/drama_melancholy_frost_01.mp3",
+                       "tags":  [
+                                    "flute",
+                                    "duduk",
+                                    "winter",
+                                    "lonely"
+                                ],
+                       "mood":  "melancholy",
+                       "category":  "drama",
+                       "title":  "Steps in the Frost",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "dystopia_melancholy_monday_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dystopia_melancholy_monday_01.mp3",
+                       "tags":  [
+                                    "synthwave",
+                                    "neon",
+                                    "cyberpunk",
+                                    "electronic"
+                                ],
+                       "mood":  "melancholy",
+                       "category":  "dystopia",
+                       "title":  "The Edge of Monday",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "thriller_tension_compartment_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/thriller_tension_compartment_01.mp3",
+                       "tags":  [
+                                    "cello",
+                                    "beats",
+                                    "suspense",
+                                    "chase"
+                                ],
+                       "mood":  "tension",
+                       "category":  "thriller",
+                       "title":  "The Last Compartment",
+                       "intensity":  4
+                   },
+                   {
+                       "id":  "fantasy_cozy_anchor_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_cozy_anchor_01.mp3",
+                       "tags":  [
+                                    "accordion",
+                                    "guitar",
+                                    "violin",
+                                    "tavern"
+                                ],
+                       "mood":  "cozy",
+                       "category":  "fantasy",
+                       "title":  "The Widow\u0027s Anchor",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "fantasy_action_taverngate_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_action_taverngate_01.mp3",
+                       "tags":  [
+                                    "folk",
+                                    "lute",
+                                    "cello",
+                                    "drums"
+                                ],
+                       "mood":  "action",
+                       "category":  "fantasy",
+                       "title":  "Tides at the Tavern Gate",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "fantasy_action_frozenbough_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_action_frozenbough_01.mp3",
+                       "tags":  [
+                                    "folk",
+                                    "lute",
+                                    "cello",
+                                    "percussion"
+                                ],
+                       "mood":  "action",
+                       "category":  "fantasy",
+                       "title":  "Under the Frozen Bough",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "dystopia_mysterious_leveltwelve_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dystopia_mysterious_leveltwelve_01.mp3",
+                       "tags":  [
+                                    "synth",
+                                    "space",
+                                    "cyberpunk",
+                                    "ambient"
+                                ],
+                       "mood":  "mysterious",
+                       "category":  "dystopia",
+                       "title":  "View from Level Twelve",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "thriller_tension_palemist_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/thriller_tension_palemist_01.mp3",
+                       "tags":  [
+                                    "strings",
+                                    "ticking",
+                                    "suspense",
+                                    "orchestral"
+                                ],
+                       "mood":  "tension",
+                       "category":  "thriller",
+                       "title":  "Vigil in the Pale Mist",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "horror_tension_timber_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/horror_tension_timber_01.mp3",
+                       "tags":  [
+                                    "dark",
+                                    "cello",
+                                    "ambient",
+                                    "creepy"
+                                ],
+                       "mood":  "tension",
+                       "category":  "horror",
+                       "title":  "When the Timber Groans",
+                       "intensity":  3
+                   },
+                   {
+                       "id":  "ambience_calm_heavystone_01",
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/ambience_calm_heavystone_01.mp3",
+                       "tags":  [
+                                    "ambient",
+                                    "synth",
+                                    "deep",
+                                    "underground"
+                                ],
+                       "mood":  "calm",
+                       "category":  "ambience",
+                       "title":  "Beneath the Heavy Stone",
+                       "intensity":  2
+                   },
+                   {
+                       "id":  "dystopia_tension_labyrinth_01",
+                       "title":  "The Iron Labyrinth",
+                       "category":  "dystopia",
+                       "mood":  "tension",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dystopia_tension_labyrinth_01.mp3",
+                       "tags":  [
+                                    "dystopia",
+                                    "electronic",
+                                    "synthwave",
+                                    "cyberpunk",
+                                    "tension"
+                                ]
+                   },
+                   {
+                       "id":  "horror_mysterious_lastkey_01",
+                       "title":  "Last Turn of the Key",
+                       "category":  "horror",
+                       "mood":  "mysterious",
+                       "intensity":  2,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/horror_mysterious_lastkey_01.mp3",
+                       "tags":  [
+                                    "horror",
+                                    "music box",
+                                    "celesta",
+                                    "mysterious",
+                                    "ambient"
+                                ]
+                   },
+                   {
+                       "id":  "horror_mysterious_unlitaltar_01",
+                       "title":  "The Unlit Altar",
+                       "category":  "horror",
+                       "mood":  "mysterious",
+                       "intensity":  2,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/horror_mysterious_unlitaltar_01.mp3",
+                       "tags":  [
+                                    "horror",
+                                    "violin",
+                                    "dark ambient",
+                                    "drone",
+                                    "mysterious"
+                                ]
+                   },
+                   {
+                       "id":  "thriller_tension_ribs_01",
+                       "title":  "Ticking Behind the Ribs",
+                       "category":  "thriller",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/thriller_tension_ribs_01.mp3",
+                       "tags":  [
+                                    "thriller",
+                                    "piano",
+                                    "ticking",
+                                    "strings",
+                                    "suspense"
+                                ]
+                   },
+                   {
+                       "id":  "dark_fantasy_action_floorboards_01",
+                       "title":  "Breath Under the Floorboards",
+                       "category":  "dark_fantasy",
+                       "mood":  "action",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_action_floorboards_01.mp3",
+                       "tags":  [
+                                    "dark_fantasy",
+                                    "violin",
+                                    "hybrid",
+                                    "action",
+                                    "beats"
+                                ]
+                   },
+                   {
+                       "id":  "historical_epic_ironprice_01",
+                       "title":  "The Price of Iron",
+                       "category":  "historical",
+                       "mood":  "epic",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/historical_epic_ironprice_01.mp3",
+                       "tags":  [
+                                    "historical",
+                                    "orchestral",
+                                    "brass",
+                                    "epic",
+                                    "battle"
+                                ]
+                   },
+                   {
+                       "id":  "thriller_tension_lockeddoor_01",
+                       "title":  "Behind the Locked Door",
+                       "category":  "thriller",
+                       "mood":  "tension",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/thriller_tension_lockeddoor_01.mp3",
+                       "tags":  [
+                                    "thriller",
+                                    "electronic",
+                                    "synth",
+                                    "suspense",
+                                    "beat"
+                                ]
+                   },
+                   {
+                       "id":  "horror_mysterious_heavyunseen_01",
+                       "title":  "The Heavy Unseen",
+                       "category":  "horror",
+                       "mood":  "mysterious",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/horror_mysterious_heavyunseen_01.mp3",
+                       "tags":  [
+                                    "horror",
+                                    "dark ambient",
+                                    "bass",
+                                    "eerie",
+                                    "mysterious"
+                                ]
+                   },
+                   {
+                       "id":  "dystopia_mysterious_heavydoor_01",
+                       "title":  "Before the Heavy Door",
+                       "category":  "dystopia",
+                       "mood":  "mysterious",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dystopia_mysterious_heavydoor_01.mp3",
+                       "tags":  [
+                                    "dystopia",
+                                    "dark synth",
+                                    "ambient",
+                                    "mysterious",
+                                    "tension"
+                                ]
+                   },
+                   {
+                       "id":  "fantasy_calm_pineneedles_01",
+                       "title":  "Pine Needles on Stone",
+                       "category":  "fantasy",
+                       "mood":  "calm",
+                       "intensity":  1,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_calm_pineneedles_01.mp3",
+                       "tags":  [
+                                    "fantasy",
+                                    "harp",
+                                    "flute",
+                                    "strings",
+                                    "calm"
+                                ]
+                   },
+                   {
+                       "id":  "fantasy_calm_breathdawn_01",
+                       "title":  "Breath Before Dawn",
+                       "category":  "fantasy",
+                       "mood":  "calm",
+                       "intensity":  1,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_calm_breathdawn_01.mp3",
+                       "tags":  [
+                                    "fantasy",
+                                    "acoustic guitar",
+                                    "flute",
+                                    "peaceful",
+                                    "calm"
+                                ]
+                   },
+                   {
+                       "id":  "ambience_cozy_afterrain_01",
+                       "title":  "After the Rain",
+                       "category":  "ambience",
+                       "mood":  "cozy",
+                       "intensity":  2,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/ambience_cozy_afterrain_01.mp3",
+                       "tags":  [
+                                    "ambience",
+                                    "lofi",
+                                    "jazz",
+                                    "rain",
+                                    "cozy"
+                                ]
+                   },
+                   {
+                       "id":  "drama_tragic_permafrost_01",
+                       "title":  "Under the Permafrost",
+                       "category":  "drama",
+                       "mood":  "tragic",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/drama_tragic_permafrost_01.mp3",
+                       "tags":  [
+                                    "drama",
+                                    "cello",
+                                    "strings",
+                                    "acoustic",
+                                    "tragic"
+                                ]
+                   },
+                   {
+                       "id":  "dark_fantasy_tragic_beneathbough_01",
+                       "title":  "Beneath the Frozen Bough",
+                       "category":  "dark_fantasy",
+                       "mood":  "tragic",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_tragic_beneathbough_01.mp3",
+                       "tags":  [
+                                    "dark_fantasy",
+                                    "cello",
+                                    "orchestral",
+                                    "tragic",
+                                    "epic"
+                                ]
+                   },
+                   {
+                       "id":  "dark_fantasy_action_bitterfrost_01",
+                       "title":  "Bone and Bitter Frost",
+                       "category":  "dark_fantasy",
+                       "mood":  "action",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_action_bitterfrost_01.mp3",
+                       "tags":  [
+                                    "dark_fantasy",
+                                    "folk",
+                                    "cello",
+                                    "lute",
+                                    "action"
+                                ]
+                   },
+                   {
+                       "id":  "fantasy_action_ironfjord_01",
+                       "title":  "Iron Fjord",
+                       "category":  "fantasy",
+                       "mood":  "action",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/fantasy_action_ironfjord_01.mp3",
+                       "tags":  [
+                                    "fantasy",
+                                    "folk",
+                                    "violin",
+                                    "percussion",
+                                    "action"
+                                ]
+                   },
+                   {
+                       "id":  "dark_fantasy_action_ironpine_01",
+                       "title":  "Iron and Pine",
+                       "category":  "dark_fantasy",
+                       "mood":  "action",
+                       "intensity":  4,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/dark_fantasy_action_ironpine_01.mp3",
+                       "tags":  [
+                                    "dark_fantasy",
+                                    "folk",
+                                    "violin",
+                                    "percussion",
+                                    "battle"
+                                ]
+                   },
+                   {
+                       "id":  "drama_melancholy_frozenpath_01",
+                       "title":  "Walking the Frozen Path",
+                       "category":  "drama",
+                       "mood":  "melancholy",
+                       "intensity":  3,
+                       "duration":  180,
+                       "url":  "https://raw.githubusercontent.com/amyvibesato-prog/adele-music/main/audio/drama_melancholy_frozenpath_01.mp3",
+                       "tags":  [
+                                    "drama",
+                                    "violin",
+                                    "strings",
+                                    "melancholy",
+                                    "emotional"
+                                ]
                    }
                ]
 }
